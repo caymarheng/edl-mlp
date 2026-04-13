@@ -1,0 +1,11 @@
+{
+  "subset_name": "restaurant_hist_text",
+  "rows": 11993,
+  "unique_operations": 4829,
+  "train_rows": 5530,
+  "valid_rows": 4078,
+  "test_rows": 2385,
+  "positive_rate": 0.10322688234803636,
+  "test_positive_rate": 0.10775681341719077,
+  "text_dim": 384
+}
